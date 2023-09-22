@@ -1,5 +1,3 @@
-# WEEK 1: SUPERVISOR MEETING MINUTES
-
 **Date:** 20/09/2023 \
 **Time:** 15:00-15:30 \
 **Present:** Dr Jake Lever, Stella Eva Tsiapali
