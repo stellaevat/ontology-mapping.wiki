@@ -30,7 +30,7 @@
 * Ontology mapping, but specific problems to choose from (e.g. matching exactly or being child of other)
 * Find a paper that interests me and reimplement it, change things along the way (e.g. the one in the proposal but explore others)
 
-### Next week objectives
+### Next objectives
 
 1. Select Calendy time for regular meeting
 2. Set up & share GitHub 
