@@ -2,6 +2,14 @@
 **Time:** 15:00-15:30 \
 **Present:** Dr Jake Lever, Stella Eva Tsiapali
 
+### Progress made
+
+* Picked Tue 3pm as the weekly meeting slot
+* Set up GitHub for project and added supervisor as collaborator
+* Read supervisor's project guide 
+* Looked into Chen et al. (2022) from the proposal in detail
+* Read other relevant papers, found Silva et al. (2022) particularly interesting
+
 ### Issues discussed
 
 **Admin:**
@@ -9,7 +17,7 @@
 
 **Project scope:**
 
-* Not as extensive as Chen et al. (2022) from the proposal (i.e. no need to consider vectorisation method AND alignment method AND different relations)
+* Not as extensive as Chen et al. (2022) (i.e. no need to consider vectorisation method AND alignment method AND different relations)
 * Medium complexity that can be limited further if necessary (things taking longer than expected) or extended (things easier than expected or wanting to dive deeper into something)
 * If aligning multiple ontologies, limiting from 28 to e.g. 5 might make it feasible
 
@@ -32,7 +40,7 @@
 * Effect of clustering ontology subgraphs before finding mappings to reduce naive mappings (e.g. homonyms)
 
 
-### Next week objectives
+### Next objectives
 
 1. Continue literature surveying (look at datasets used too)
 2. Try to get more concrete idea of what exactly to work on
