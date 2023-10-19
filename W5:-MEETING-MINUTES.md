@@ -4,19 +4,19 @@
 
 ### Progress made
 
-* Read some more papers
-* Looked into how to load OWL data and extract the relations encoded in it:
+1. Read some more papers
+2. Looked into how to load OWL data and extract the relations encoded in it:
     * Write parsing script, or
     * Use OWLAPI in conjunction with JPype
-* Looked into the code of *Chen et al.*
-* Looked at the structure of specific ontologies, esp. in depth for Gene Ontology (GO):
+3. Looked into the code of *Chen et al.*
+4. Looked at the structure of specific ontologies, esp. in depth for Gene Ontology (GO):
     * Split into 3 (*cellular component*, *biological process*, and *molecular function*)
     * Different types of relations (*is_a*, *part_of*, *regulates*, *positively_regulates*, and *negatively_regulates*)
     * 3 parts are is_a disjoint, but have other relations between them
-* Came up with idea for how to analyse results:
+5. Came up with idea for how to analyse results:
     * Compare across types of GO relations
     * Compare within vs across 3 sections of GO
-* Started setting up, but struggling to enable CUDA for GPU
+6. Started setting up, but struggling to enable CUDA for GPU
 
 ### Issues discussed
 
