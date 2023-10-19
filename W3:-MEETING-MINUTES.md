@@ -4,9 +4,9 @@
 
 ### Progress made
 
-* Read more papers
-* Found more options for methods to follow but still not able to decide
-* Found paper proposing datasets and evaluations methods for relevant tasks (He et al., 2022)
+1. Read more papers
+2. Found more options for methods to follow but still not able to decide
+3. Found paper proposing datasets and evaluations methods for relevant tasks (He et al., 2022)
 
 ### Issues discussed
 
