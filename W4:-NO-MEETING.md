@@ -1,1 +1,1 @@
-Meeting cancelled this week.
+Meeting cancelled by supervisor this week.
