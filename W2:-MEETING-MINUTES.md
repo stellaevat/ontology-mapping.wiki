@@ -4,11 +4,11 @@
 
 ### Progress made
 
-* Picked Tue 3pm as the weekly meeting slot
-* Set up GitHub for project and added supervisor as collaborator
-* Read supervisor's project guide 
-* Looked into Chen et al. (2022) from the proposal in detail
-* Read other relevant papers, found Silva et al. (2022) particularly interesting
+1. Picked Tue 3pm as the weekly meeting slot
+2. Set up GitHub for project and added supervisor as collaborator
+3. Read supervisor's project guide 
+4. Looked into Chen et al. (2022) from the proposal in detail
+5. Read other relevant papers, found Silva et al. (2022) particularly interesting
 
 ### Issues discussed
 
