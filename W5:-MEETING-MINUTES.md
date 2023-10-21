@@ -33,7 +33,7 @@
     1. Already has a direct match in the ontology (and which is that)
     2. No match in the ontology but fits somewhere in it (and where is that)
     3. No match in the ontology and no good fit anywhere in it (only likely if aligning unrelated ontologies)
-* Clustering can be used to break the ontology into sections, and then we can try to align only wiht some of those
+* Clustering can be used to break the ontology into sections, and then we can try to align only with some of those (e.g. based on closest centroids)
 * Alternatively, can utilise intrinsic hierarchy of the ontology, and trace a path from the root to the best place for the new node (e.g. a multi-class classification at every step)
 * Writing some basic things down in code can help guide decision on what methods to use
 
