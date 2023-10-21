@@ -25,7 +25,7 @@
 * OBO files much better formatted than OWL
 * Python may also have libraries to parse OBO, e.g. look into **pronto**
 * JPype for OWLAPI would complicate things, so avoid it
-* Consider using DOID and NCIT for cancer-related concepts, Jake already very well familiar with DOID
+* Consider using DOID and NCIT for cancer-related concepts, Jake already very familiar with DOID
 
 **Ontology Alignment:**
 
