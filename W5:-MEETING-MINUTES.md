@@ -12,7 +12,7 @@
 4. Looked at the structure of specific ontologies, esp. in depth for Gene Ontology (GO):
     * Split into 3 (*cellular component*, *biological process*, and *molecular function*)
     * Different types of relations (*is_a*, *part_of*, *regulates*, *positively_regulates*, and *negatively_regulates*)
-    * 3 parts are is_a disjoint, but have other relations between them
+    * 3 parts are *is_a* disjoint, but have other relations between them
 5. Came up with idea for how to analyse results:
     * Compare across types of GO relations
     * Compare within vs across 3 sections of GO
