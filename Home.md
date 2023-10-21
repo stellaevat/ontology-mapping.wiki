@@ -13,5 +13,8 @@ Bioinformatics research is underpinned by ontologies that are used to label dise
  
 This project will examine how deep learning techniques, particularly using BERT models can be used to align different ontologies. Building on the [BERTSubs](https://doi.org/10.1007/s11280-023-01169-9) paper, this project will try out different methods to identify links between two ontologies that cover the same biomedical concepts. This will make use of the text names of ontology terms, and possibly integrate in additional text from the biomedical literature, to make predictions about how two ontologies overlap. The methods will be benchmarked against a public dataset.
 
-### Reference Manager
+### Links
+Colab: https://colab.research.google.com/drive/1KLZt8jz9g-C2vhGBxBcPQTqP9k5AAnmr?usp=sharing
+
+Reference Manager: []
 
