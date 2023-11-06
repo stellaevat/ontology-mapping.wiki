@@ -14,7 +14,7 @@
 
 * Thrown when training, some vector sizes don't match, seems to be related to embeddings
 * Entity sentences likely too long, so remove siblings to reduce length
-* Re tokenization, keep splitting at dashes
+* Regarding tokenization, keep splitting at dashes
 
 **How to address the problem:**
 
@@ -47,5 +47,6 @@
 ### Next objectives
 
 1. Resolve Hugging Face error by shortening sentences
-2. Research cross-encoders & bi-encoders
-3. Try the cross-encoder/bi-encoder approach
+2. Check how much of the dataset is multi-parent
+3. Research cross-encoders & bi-encoders
+4. Try the cross-encoder/bi-encoder approach
