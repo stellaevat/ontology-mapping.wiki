@@ -13,16 +13,16 @@
 **Hugging Face error:**
 
 * Thrown when training, some vector sizes don't match, seems to be related to embeddings
-* Entity sentences likely too long
-* Remove siblings from sentences to restrict sentence length
+* Entity sentences likely too long, so remove siblings to reduce length
+* Re tokenization, keep splitting at dashes
 
 **How to address the problem:**
 
 * Classification task:
-    * Interesting idea, BUT
-    * Doesn't take advantage of the target context at all
+    * Interesting idea, but doesn't take advantage of the target context at all
     * Most target entities won't show up in training so it won't be possible to predict them as supersumers
     * For multiple parents, it would need to be a multi-label classification
+    * Check how much of the input is multi-parent - are there many with a few parents or few with many parents?
 * Cross-encoder:
     * Input combining source and target context (e.g. source entity, its parents, target supersumer, data related to that)
     * Binary output of whether sentence represents a subsumption ot not
