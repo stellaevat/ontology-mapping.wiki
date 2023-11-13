@@ -39,5 +39,5 @@
 ### Next objectives
 
 1. Parameter tune to get better results, at least on the training set
-2. Experiment with other methods for negative sampling
-3. Experiment with adding more information to the input sentences
+2. Go through Colab on custom models
+3. Experiment with input sentences/negative sampling
