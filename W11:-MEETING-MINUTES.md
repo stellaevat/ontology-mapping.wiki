@@ -4,7 +4,7 @@
 
 ### Progress made
 
-1. Made progress with custom bi-encoder
+1. Made progress with custom model, but results don't match the standard AutoModel
 
 ### Issues discussed
 
