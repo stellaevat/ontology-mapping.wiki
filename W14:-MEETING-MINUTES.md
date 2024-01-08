@@ -28,6 +28,7 @@
 * Can apply liner layer on top of the cosine-similarity so it can be tuned by the optimiser, rather than hardcoding an arbitrary cut-off
 * Write a method for returning just the embeddings so their similarities can be computed
 * Look at Fast Vector Similarity Library or Facebook AI Similarity Search (Faiss) for fast similarity computation across many embeddings
+* Top results from Faiss could then be classified by cross-encoder for better mapping
 
 **Alignment strategy:**
 
