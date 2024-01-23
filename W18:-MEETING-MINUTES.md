@@ -17,12 +17,12 @@
 
 * No need to consider all entities in both ontologies
     * Exact matches could be homonyms
-    * Would need to consider wider context to determine equivalence)
+    * Would need to consider wider context to determine equivalence
 * Check for exact matches in the entities involved in the known equivalences
     * See if they correspond to correct mappings or mean something different
 * Could even consider edit distance (e.g. "lung cancer" vs "lung cancers" with edit distance 1)
     * Libraries available to do this quickly
-    * Get cut-off for what should be considered exact match/easy
+    * Get cut-off for what should be considered easy (exact match)
     * Split data between between easy/medium (close)/hard, and work on the hard ones
     * If all are easy maybe compare methods against the exact matches
 
