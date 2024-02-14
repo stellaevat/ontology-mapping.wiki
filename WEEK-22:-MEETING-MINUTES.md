@@ -34,9 +34,9 @@
 **Submission details:**
 
 * Dissertation should be about 32-40 pages, and a quarter of that (about 10 pages) could be Chapter 2
-    * Background: what are ontologies/why should anyone care, what are subsumptions, how does BERT fit into this (history of BERT models not necessary, but how they fit into the problem), figures to explain things (e.g. two ontology-trees connecting, nodes with metadata included in them)
-    * Literature survey: how others have approached the problem
-    * Research questions: informed by all of this, what am I going to examine
+    * **Background:** what are ontologies/why should anyone care, what are subsumptions, how does BERT fit into this (history of BERT models not necessary, but how they fit into the problem), figures to explain things (e.g. two ontology-trees connecting, nodes with metadata included in them)
+    * **Literature review:** how others have approached the problem
+    * **Research questions:** informed by all of this, what am I going to examine
 * Keep the other marker in mind, and that I need to explain the problem to them too
 * Moving from notebooks to scripts is ideal but optional, it doesn't need to be prioritised, especially because the code is only ever looked at if something seems weird in the dissertation
 
