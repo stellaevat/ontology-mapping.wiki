@@ -25,11 +25,11 @@
 
 * Is it okay to use older sources when explaining more basic things/older concepts, e.g. ontologies?
     * Don't worry about sources being old, and also no need to cite very basic wide-spread concepts like ontologies (but maybe review articles would be good for that)
-* Ontology Alignment section can talk about the task in general, then Previous Work section can talk about all sorts of approaches (including the deep learning ones)
+* **Ontology Alignment** section can talk about the task in general, then Previous Work section can talk about all sorts of approaches (including the deep learning ones)
 * If not explicitly comparing bi-encoder with cross-encoder, then no need to explain the latter in the background section. Focus on bi-encoders and maybe also their importance in Information Retrieval
 * **Sentence Generation** can also be called **Serialization** (turning tables of data into text strings)
 * **Neural Network Architectures** can change into **Bi-encoder Implementation** if only focusing on that
-* For the **Results**, if research questions are short enough they can be used as the section headings (e.g. "RQ1: ...")
+* For the **Results**, if research questions are short enough they can be used as the section headings (e.g. "**RQ1: ...**")
 * **Results** can conclude with some **Discussion** (of things not already covered) and/or **Error Analysis**
 * **Reflection** in **Conclusion** should be about what you would do differently if you did this research again (no point in saying that you've learnt a lot etc.)
 
